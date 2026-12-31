@@ -481,4 +481,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/pavithra4338/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/pavithra4338/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
